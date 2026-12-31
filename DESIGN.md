@@ -218,7 +218,7 @@ Do not display internal severity tokens, reviewer identities, storage paths, has
 
 ## Visual language
 
-- Use the shared ZenStory tokens (`tokens.css`): warm paper (`#faf5ea` / `#fdfbf5` / `#f2ebdc`) with navy ink
+- Use the shared binkljinokef tokens (`tokens.css`): warm paper (`#faf5ea` / `#fdfbf5` / `#f2ebdc`) with navy ink
   (`#081431`) in light mode, deep navy surfaces (`#081431` / `#0d1a3a` / `#15254d`) with cream text (`#f7edd8`)
   in dark mode, and cyan (`#0891b2` / `#22d3ee`) for focus rings and current stage/selection.
 - Use the signal vermilion (`#c2412b` / `#e5694c`) for next-step callouts and danger (`#b3302a` / `#ec7a70`) for

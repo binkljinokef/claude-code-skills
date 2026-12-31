@@ -1,7 +1,7 @@
 # Source release
 
 This repository publishes a tracked-source archive through the reviewed shared
-ZenStory source-release controls. A stable tag binds the reviewed source, exact-commit
+binkljinokef source-release controls. A stable tag binds the reviewed source, exact-commit
 CI results and public release assets.
 
 ## Contract

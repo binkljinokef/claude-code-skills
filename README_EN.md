@@ -310,9 +310,9 @@ Re-run the same install command to update the skills. When upgrading an older pr
 
 <https://linux.do>
 
-## Part of ZenStory AI
+## Part of binkljinokef
 
-This project is maintained by [ZenStory AI](https://binkljinokef.github.io/claude-code-skills/) — open-source, agent-native tools for creating, adapting, and producing stories (GitHub org: [binkljinokef](https://github.com/binkljinokef)). Sibling projects:
+This project is maintained by [binkljinokef](https://binkljinokef.github.io/claude-code-skills/) — open-source, agent-native tools for creating, adapting, and producing stories (GitHub org: [binkljinokef](https://github.com/binkljinokef)). Sibling projects:
 
 | Project | What it does |
 | --- | --- |

@@ -8,7 +8,7 @@ Status: implemented
 
 ## Decision
 
-两份 README 采用同一顺序：语言切换行、标题与一句话定位、单条项目主页链接、徽章、`docs/assets/dashboard-zh.png` 首屏截图、项目简介与"由来"、安装（最短命令在前，手动链接收进 `<details>`）、快速开始（0–6 步示例请求加一条只交文本的原著改编请求，标为"复制改一改就能用"）、十一个技能（流程图与职责表原样保留）、演示样片、本地短剧创作台、延伸阅读、致谢、ZenStory AI 项目表。
+两份 README 采用同一顺序：语言切换行、标题与一句话定位、单条项目主页链接、徽章、`docs/assets/dashboard-zh.png` 首屏截图、项目简介与"由来"、安装（最短命令在前，手动链接收进 `<details>`）、快速开始（0–6 步示例请求加一条只交文本的原著改编请求，标为"复制改一改就能用"）、十一个技能（流程图与职责表原样保留）、演示样片、本地短剧创作台、延伸阅读、致谢、binkljinokef 项目表。
 
 删除了顶部 `> 项目页 … · 全部项目 …` 引用条；项目主页只留 `项目主页：https://binkljinokef.github.io/claude-code-skills/` / `Project page: https://binkljinokef.github.io/claude-code-skills//claude-code-skills` 一行。删除了"但不是其他技能的安装门禁""文字约束不能保证生成结果一致""章节不必一章对应一集"及"其余目录仅作为…而不是当前工作流的说明"这类只用来划边界的句子；Python 3.9 的要求只在安装一节说一次。原"从创作任务开始"的两条 binkljinokef.github.io/claude-code-skills 指南与 docs/ 下三篇文档压缩为"延伸阅读"一行一条，放在创作台之后。命令、路径、技能名与数量、徽章、许可证、致谢、示例链接、演示视频链接和项目表内容不变。
 
@@ -24,6 +24,6 @@ Status: implemented
 
 ## Verification
 
-手动检查：前两屏依次是标题、项目主页、徽章、dashboard 截图、简介、安装命令与快速开始示例请求，与 CHANGELOG、skills/ 目录中的技能名和数量一致。对 README.md 与 README_EN.md grep `不会自动同步|不是安装命令|也不要求把所有阶段跑完|输出仍需审阅|不等于|不承诺|不表示|不保证|独立产品|截至|as of|do not sync|separate product|does not promise|not a guarantee|not evidence|核对于|Last checked|Source checked|项目页：|All ZenStory AI projects` 为空。
+手动检查：前两屏依次是标题、项目主页、徽章、dashboard 截图、简介、安装命令与快速开始示例请求，与 CHANGELOG、skills/ 目录中的技能名和数量一致。对 README.md 与 README_EN.md grep `不会自动同步|不是安装命令|也不要求把所有阶段跑完|输出仍需审阅|不等于|不承诺|不表示|不保证|独立产品|截至|as of|do not sync|separate product|does not promise|not a guarantee|not evidence|核对于|Last checked|Source checked|项目页：|All binkljinokef projects` 为空。
 
 后续调整：合并 `由来`、移除 `延伸阅读` 等尾节并收敛 FAQ 见 [精简 README 非核心章节与模型细则 FAQ](../simplification/2026-11-19-slim-readme-sections-and-faq.md)。

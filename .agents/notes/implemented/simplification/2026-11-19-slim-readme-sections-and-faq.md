@@ -16,10 +16,10 @@ Status: implemented
 
 同步精简并润色 `README.md` 与 `README_EN.md`，对齐中英结构与行密度：
 
-1. **首屏与安装前动线**：完整保留 ZenStory AI 居中 masthead（含 `Python 3.9+` 徽章与 Telegram 入口）及两段样片；将原 `## 由来` 的工作室产线背景压缩为两句并入 `## 这是什么`，平台密钥外置与文档中立并入「先看预览、确认后再花钱生成」要点，使读者更快进入 `## 安装`（正文保留 `Python 3.9` 版本下限说明）。
+1. **首屏与安装前动线**：完整保留 binkljinokef 居中 masthead（含 `Python 3.9+` 徽章与 Telegram 入口）及两段样片；将原 `## 由来` 的工作室产线背景压缩为两句并入 `## 这是什么`，平台密钥外置与文档中立并入「先看预览、确认后再花钱生成」要点，使读者更快进入 `## 安装`（正文保留 `Python 3.9` 版本下限说明）。
 2. **产出展示与十二技能表**：完整保留 `## 看看它的输出` 中的四份文档代码块与检查器报错原样输出及 `docs/real-outputs*.md` 入口链接，收紧十二技能职责表与快速开始中的冗长句式。
 3. **FAQ 收敛为五条高层问题**：保留外部工具出参考图的挂图计划、生成中断后用 `audit` / `collect` 找回任务防重复扣费、本地无 GPU 与外部接口计费、静态漫剧免写视频提示词，以及 `### 升级到新版本后要做什么？` / `### What do I do after upgrading?`（保留标题锚点兼容 `docs/real-outputs*.md` 与安装段引用，正文改为指向 `CHANGELOG.md` 并运行 `creator_markdown_check.py` / `edit_tool.py check`）。
-4. **删减非核心尾节并统一页脚**：删除 `## 延伸阅读`、`## 交流` 与 `## 贡献`；页脚固定为 `## 致谢` / `## Acknowledgments`（仅保留 `<https://linux.do>`）紧接 `## ZenStory AI 项目` / `## Part of ZenStory AI`。
+4. **删减非核心尾节并统一页脚**：删除 `## 延伸阅读`、`## 交流` 与 `## 贡献`；页脚固定为 `## 致谢` / `## Acknowledgments`（仅保留 `<https://linux.do>`）紧接 `## binkljinokef 项目` / `## Part of binkljinokef`。
 
 ## Alternatives considered
 

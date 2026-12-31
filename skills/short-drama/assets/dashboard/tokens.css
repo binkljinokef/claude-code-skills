@@ -1,5 +1,5 @@
 /*
- * ZenStory Workbench Design Tokens (aligned with app.binkljinokef.github.io/claude-code-skills)
+ * binkljinokef Workbench Design Tokens (aligned with app.binkljinokef.github.io/claude-code-skills)
  * Shared by oh-story-claudecode & claude-code-skills local dashboards.
  * Theme: follows system; :root[data-theme="light" | "dark"] overrides explicitly.
  */
@@ -7,7 +7,7 @@
 :root {
   color-scheme: light;
 
-  /* ── Brand Identity (aligned with ZenStory Logo.tsx / favicon.svg) ── */
+  /* ── Brand Identity (aligned with binkljinokef Logo.tsx / favicon.svg) ── */
   --zs-brand-navy: #081431;
   --zs-brand-cream: #F7EDD8;
   --zs-brand-cyan: #22D3EE;
@@ -34,7 +34,7 @@
   --zs-ink-300: hsl(220 10% 68%);       /* #a5abb6  line numbers, disabled marks */
   --zs-on-ink: hsl(0 0% 100%);          /* #ffffff  text on dark solid surfaces */
 
-  /* ── Primary & Accent (ZenStory Literary Ink-Blue) ── */
+  /* ── Primary & Accent (binkljinokef Literary Ink-Blue) ── */
   --zs-primary: hsl(220 70% 50%);       /* #2664d9  single solid primary action */
   --zs-primary-hover: hsl(220 70% 42%); /* #2054b6  primary hover */
   --zs-on-primary: hsl(0 0% 100%);      /* #ffffff  white on primary */
@@ -52,7 +52,7 @@
   --zs-signal-ink: hsl(30 90% 30%);     /* #924a08  AA readable amber text */
   --zs-signal-wash: hsl(38 85% 50% / 0.10);
 
-  /* ── Semantic Status (Exact ZenStory AA text tokens) ── */
+  /* ── Semantic Status (Exact binkljinokef AA text tokens) ── */
   --zs-ok: hsl(142 71% 45%);            /* #22c55e  dot / icon */
   --zs-ok-text: hsl(142 72% 27%);       /* #137333  badge text on light tint */
   --zs-ok-wash: hsl(142 71% 45% / 0.12);
@@ -94,7 +94,7 @@
   --zs-media-ink: #ffffff;
   --zs-scrim: rgba(15, 23, 42, 0.42);
 
-  /* ── Typography (ZenStory Workbench Stack) ── */
+  /* ── Typography (binkljinokef Workbench Stack) ── */
   --zs-sans: "Plus Jakarta Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
     "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --zs-display: "Crimson Pro", "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
@@ -139,7 +139,7 @@
   --zs-space-12: 48px;
   --zs-space-16: 64px;
 
-  /* ── Radius Ladder (aligned with ZenStory tailwind/tokens) ── */
+  /* ── Radius Ladder (aligned with binkljinokef tailwind/tokens) ── */
   --zs-radius-xs: 4px;    /* badges, tags, kbd */
   --zs-radius-sm: 6px;    /* compact buttons, tree items */
   --zs-radius-ctl: 8px;   /* toolbar buttons, inputs, pills */
@@ -154,7 +154,7 @@
   --zs-shadow-lg: 0 20px 25px -5px hsl(0 0% 0% / 0.14), 0 8px 10px -6px hsl(0 0% 0% / 0.08);
   --zs-shadow-inset: 0 1px 2px hsl(0 0% 0% / 0.08);
 
-  /* ── Focus & Motion (aligned with ZenStory animations.css) ── */
+  /* ── Focus & Motion (aligned with binkljinokef animations.css) ── */
   --zs-focus-width: 2px;
   --zs-focus-offset: 2px;
   --zs-focus-ring: 0 0 0 2px var(--zs-surface), 0 0 0 4px var(--zs-focus);
@@ -340,7 +340,7 @@
 }
 
 /*
- * ZenStory official topbar mark (transparent, no box): pages inherit
+ * binkljinokef official topbar mark (transparent, no box): pages inherit
  * currentColor across themes and the four-point star stays brand cyan.
  */
 .zs-brand {

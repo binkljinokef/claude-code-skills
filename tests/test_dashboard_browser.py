@@ -714,7 +714,7 @@ class CreatorDeskBrowserTests(Browser, unittest.TestCase):
         self.assertIn("我的修改", path.read_text(encoding="utf-8"))
 
     def test_round3_binkljinokef_logo_direct_interactions_and_defect_fixes(self) -> None:
-        # 1. ZenStory SVG logo, favicon Data URI, zero legacy stamp.
+        # 1. binkljinokef SVG logo, favicon Data URI, zero legacy stamp.
         page = self.open(1440, 900, route="#/")
         expect(page.locator("#topbar .zs-brand svg.zs-logo-mark")).to_have_count(1)
         expect(page.locator(".zs-mark")).to_have_count(0)
