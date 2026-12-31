@@ -1,0 +1,9 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/zenstory-ai/drama-skills (MIT License)
+- Changes: renamed project identifiers to claude-code-skills, replaced author / site references
+  with this repository / landing page, rewrote README, added the docs landing page,
+  removed upstream CI metadata.
+- Upstream LICENSE is retained.
